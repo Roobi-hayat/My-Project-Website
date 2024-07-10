@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Crave Wave</title>
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" type="text/css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" type="text/css"
+        rel=stylesheet>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+    <!-- icon-->
+    <link rel="shortcut icon" href="Images/crown-symbol.png" type="image/x-icon">
+
+    <!--font awsome cdn link-->
+    <link rel="stylesheet" href="https://cdnjs.com/libraries/font-awesome/5.15.3/css/all.min.css">
+
+    <!--css link-->
+    <link href="contact.css" type="text/css" rel="stylesheet">
+
+    </body>
+
+    <!--header section starts-->
+    <header>
+        <a href="#" class="logo"><img class="img" src="images/crown-symbol.png" width="60 " height="40"
+                alt="Crave Wave - Home">Crave Wave</a>
+
+        <nav class="navbar" id="navbar">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="menu.html">Menu</a>
+            <a class="active" href="contact.html">Contact Us</a>
+            <a href="order.html">Order</a>
+            <a href="login.html">Login/Signup</a>
+        </nav>
+
+        <div class="icons">
+            <i class="fas fa-search" id="search-icon"></i>
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-shopping-cart"></a>
+        </div>
+    </header>
+    <!-- header section ends -->
+
+    <!-- Search form -->
+    <form action="" id="search-form">
+        <input type="search" placeholder="Search here..." name="" id="search-box">
+        <label for="search-box" class="fas fa-search"></label>
+        <i class="fas fa-times" id="close"></i>
+    </form>
+
+
+    <!-- Contact Us Section -->
+    <div class="row">
+        <div class="box">
+            <h1 class="sub-heading">Contact</h1>
+            <h2 class="heading"><i class="fas fa-phone"></i>0156543210</h2>
+            <br>
+            <h2 class="heading"><i class="fas fa-at"></i> support@cravewave.com</h2>
+            <br>
+            <h2 class="heading"><i class="fa fa-map-marker"></i>2nd Street,<br>F7, near Safah Gold Mall, <br> Pakistan
+            </h2>
+
+        </div>
+    </div>
+    <div class="contact">
+        <h1 class="sub-heading">Contact Us</h1>
+
+        <form class="form" action="contact.php" method="post" id="form">
+            <label for="uname" >Name:</label>
+            <input  type="text" class="uname" id="name" name="name" placeholder="Enter Your Full Name">
+
+            <br>
+
+            <textarea id="message" name="message" class="formtext" cols="50" rows="10"
+                placeholder="Enter Your Query here......"></textarea>
+
+            </textarea>
+            <br>
+            <span class="btn"><input type="submit" class="submit"></span>
+        </form>
+    </div>
+
+    <script>
+
+        document.querySelector('#search-icon').onclick = () => {
+            document.querySelector('#search-form').classList.toggle('active');
+        };
+
+        document.querySelector('#close').onclick = () => {
+            document.querySelector('#search-form').classList.remove('active');
+        };
+
+    </script>
+
+    </body>

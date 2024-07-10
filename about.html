@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crave Wave</title>
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" type="text/css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" type="text/css"
+        rel=stylesheet>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+    <!-- icon-->
+    <link rel="shortcut icon" href="Images/crown-symbol.png" type="image/x-icon">
+
+    <!-- css link -->
+    <link rel="stylesheet" href="about.css">
+</head>
+
+<body>
+
+
+    <header>
+        <a href="#" class="logo"><img class="img" src="images/crown-symbol.png" width="60 " height="40"
+                alt="Crave Wave - Home">Crave Wave</a>
+
+        <nav class="navbar" id="navbar">
+            <a href="index.html">Home</a>
+            <a class="active" href="about.html">About Us</a>
+            <a href="menu.html">Menu</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="order.html">Order</a>
+            <a href="login.html">Login/Signup</a>
+        </nav>
+
+        <div class="icons">
+            <i class="fas fa-search" id="search-icon"></i>
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-shopping-cart"></a>
+        </div>
+    </header>
+
+    <!-- Search form -->
+    <form action="" id="search-form">
+        <input type="search" placeholder="Search here..." name="" id="search-box">
+        <label for="search-box" class="fas fa-search"></label>
+        <i class="fas fa-times" id="close"></i>
+    </form>
+
+
+    <!-- About Us -->
+
+    <section class="about" id="about">
+
+        <h2 class="sub-heading">About Us</h2>
+        <h1 class="heading">Why Choose Us?</h1>
+
+        <div class="row">
+            <div class="image">
+                <img src="images/about1.png" alt="">
+            </div>
+
+            <div class="content">
+                <h3>Best Food In the country</h3>
+                <p>Welcome to Crave Wave, your ultimate destination for seamless and delectable online food delivery.
+                    At Crave Wave, we believe that great food has the power to bring joy, comfort, and convenience
+                    to your life. Our mission is to make it easier than ever to enjoy your favorite meals from the
+                    best local restaurants, all from the comfort of your home.</p>
+                <p>Founded in 2010, Crave Wave is a passionate team of food enthusiasts and tech
+                    innovators committed to transforming the way you experience food delivery. Our diverse
+                    backgrounds and shared love for food drive us to continually enhance our platform,
+                    ensuring you get the best possible dining experience.</p>
+                <p>Enjoy fast and reliable delivery. Our friendly support team is here to help with any queries or
+                    issues, ensuring your satisfaction.</p>
+                <div class="icons-container">
+                    <div class="icons">
+                        <i class="fas fa-shipping-fast"></i>
+                        <span>Free Delivery</span>
+                    </div>
+                    <div class="icons">
+                        <i class="fas fa-dollar-sign"></i>
+                        <span>easy payment</span>
+                    </div>
+                    <div class="icons">
+                        <i class="fas fa-headset"></i>
+                        <span>24/7 service</span>
+                    </div>
+                </div>
+                <a href="#" class="btn">learn more</a>
+            </div>
+        </div>
+
+    </section>
+
+
+    <script>
+
+        document.querySelector('#search-icon').onclick = () => {
+            document.querySelector('#search-form').classList.toggle('active');
+        };
+
+        document.querySelector('#close').onclick = () => {
+            document.querySelector('#search-form').classList.remove('active');
+        };
+
+        // $(document).ready(function () {
+        //     $('#search-form').on('submit', function (e) {
+        //         e.preventDefault();
+
+        //         var searchTerm = $('#search-box').val();
+
+        //         if (searchTerm) {
+        //             window.location.href = 'menu.html?search=' + encodeURIComponent(searchTerm);
+        //         }
+        //     });
+        // });
+
+    </script>
+
+</body>
+
+</html>

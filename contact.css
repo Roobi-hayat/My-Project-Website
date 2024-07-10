@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200;300;400;600;700&display=swap');
+
+
+:root {
+    /* Colors */
+    --green:#27ae60;
+    --light-color:#666;
+    --golden: hsl(38, 61%, 73%);
+    --gray: hsla(30, 3%, 34%, 1);
+    --black-1: hsla(40, 12%, 5%, 1);
+    --black-2: hsla(210, 4%, 9%, 1);
+    --black-3: hsla(0, 0%, 13%, 1);
+    --box-shadow:0 .5rem 1.5rem rgba(0,0,0,.1);
+    --box-shadow1:0 .8rem 1.5rem var(--gray);
+
+    /* font-weight */
+    --weight-bold: 700;
+
+    /* font-size */
+    --fontSize-label: 1.2rem;
+
+    /* letter-spacing  */
+    --letterSpacing: 0.4em;
+
+    /* border-radius */
+    --radius-circle: 50%;
+
+    /* SPACING */
+    --section-space: 70px;
+}
+
+*{
+    font-family: "Nunito", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    outline: none;
+    border: none;
+    text-transform: capitalize;
+    transition: all .2s linear;
+    }
+    
+html {
+        font-size: 62.5%;
+        overflow-x: hidden;
+        scroll-padding-top: 5.5rem;
+        scroll-behavior: smooth;
+}
+
+body {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-size: cover;
+    transition:0.5s;
+}  
+
+header {
+    
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: var(--black-2);
+    padding: 1rem 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    box-shadow: var(--box-shadow1);
+}
+
+header .logo {
+    color: var(--golden);
+    font-size: 2.5rem;
+    font-weight: bolder;
+}
+
+header .navbar a {
+    font-size: 1.7rem;
+    border-radius: .5rem;
+    padding: .5rem 1.5rem;
+    color: var(--golden);
+}
+
+header .navbar a.active,
+header .navbar a:hover {
+    color: var(--black-1);
+    background: var(--golden);
+}
+
+header .icons i,
+header .icons a {
+    cursor: pointer;
+    margin-left: .5rem;
+    height: 4.5rem;
+    line-height: 4.5rem;
+    width: 4.5rem;
+    text-align: center;
+    font-size: 1.7rem;
+    color: var(--black-1);
+    border-radius: 50%;
+    background: var(--golden);
+}
+
+header .icons i:hover,
+header .icons a:hover {
+    background: goldenrod;
+    transform: rotate(360deg);
+}
+
+#search-form {
+    position: fixed;
+    top: -110%;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    z-index: 1004;
+    background: rgba(0, 0, 0, .8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 1rem;
+}
+
+#search-form.active {
+    top: 0;
+}
+
+#search-form #search-box {
+    width: 50rem;
+    border-bottom: .1rem solid #fff;
+    padding: 1rem 0;
+    color: #fff;
+    font-size: 3rem;
+    text-transform: none;
+    background: none;
+}
+
+#search-form #search-box::placeholder {
+    color: #eee;
+} 
+
+#search-form #search-box::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+}
+
+#search-form label {
+    color: #fff;
+    cursor: pointer;
+    font-size: 3rem;
+}
+
+#search-form label:hover {
+    color: var(--golden);
+}
+
+#search-form #close {
+    position: absolute;
+    color: #fff;
+    cursor: pointer;
+    top: 2rem;
+    right: 3rem;
+    font-size: 5rem;
+}
+#search-form #close:hover {
+    color: var(--golden);
+}
+
+/* Contact Us Section */
+
+.sub-heading{
+    text-align: center;
+    color: var(--golden);
+    font-size: 2.5rem;
+    font-weight: var(--weight-bold);
+    text-transform: uppercase;
+    letter-spacing: var(--letterSpacing);
+
+}
+
+.heading {
+    text-align: center;
+    color: var(--golden);
+    font-size: 2rem;
+    text-transform: uppercase;
+}
+
+.row{
+    width:60%;
+    height:600px;
+    color:black;
+    background-image: url('images/background.jpg');
+    background-repeat: no-repeat;
+    padding-left: 180px;
+    padding-top:180px;
+}
+
+.row h1 {
+    margin-bottom: 2rem;
+}
+
+.row i{
+    color:var(--green);
+    margin:5px;
+}
+
+.box{
+    width:500px;
+    height: 320px;
+    padding:15px;
+    border: .3rem solid var(--golden);
+    background: transparent;
+    color: var(--golden);
+    box-shadow: var(--box-shadow1);
+}
+
+.contact{
+    float:right;
+    height: 600px;
+    width: 40%;
+    margin: 20px; 
+    padding-top:40px;
+    text-align: center;
+    background-image: url('images/form-pattern.png');
+    background-color: var(--black-1);
+}
+
+.contact h1 {
+    margin-top: 5rem;
+}
+
+
+.form{
+    color: var(--golden);
+    margin-top:10px;
+    width: 100%;
+    float: left; 
+}
+
+.form label {
+    font-weight: var(--weight-bold);
+    text-transform: uppercase;
+    font-size: 2rem;
+}
+
+.uname{
+    background: silver;
+    border-radius: .5rem;
+    padding: 1rem;
+    font-size: 1.6rem;
+    color: var(--black-1);
+    text-transform: none;
+    margin-bottom: 3rem;
+    width: 50%;
+}
+
+.submit{
+    position: relative;
+    color: var(--golden);
+    background-color: transparent;
+    font-size: var(--fontSize-label);
+    font-weight: var(--weight-bold);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    max-width: max-content;
+    border: 2px solid var(--golden);
+    padding: 12px 45px;
+    overflow: hidden;
+    z-index: 1;
+    margin: 1rem 0 1rem 1rem;
+}
+
+.submit:hover {
+    background: var(--golden);
+    color: var(--black-1);
+}
+
+.formtext{
+    background: silver;
+    border-radius: .5rem;
+    padding: 1rem;
+    font-size: 1.6rem;
+    color: var(--black-1);
+    text-transform: none;
+    margin-bottom: 1rem;
+    width: 70%;
+}

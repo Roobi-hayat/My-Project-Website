@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crave Wave</title>
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" type="text/css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" type="text/css"
+        rel=stylesheet>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+    <!-- Swiper link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- icon-->
+    <link rel="shortcut icon" href="Images/crown-symbol.png" type="image/x-icon">
+
+    <!--font awsome cdn link-->
+    <link rel="stylesheet" href="https://cdnjs.com/libraries/font-awesome/5.15.3/css/all.min.css">
+
+    <!--css link-->
+    <link href="index.css" type="text/css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!--header section starts-->
+    <header>
+        <a href="#" class="logo"><img class="img" src="images/crown-symbol.png" width="60 " height="40"
+                alt="Crave Wave - Home">Crave Wave</a>
+
+        <nav class="navbar" id="navbar">
+            <a class="active" href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="menu.html">Menu</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="order.html">Order</a>
+            <a href="login.html">Login/Signup</a>
+        </nav>
+
+        <div class="icons">
+            <i class="fas fa-search" id="search-icon"></i>
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-shopping-cart"></a>
+        </div>
+    </header>
+    <!-- header section ends -->
+
+    <!-- Search form -->
+    <form action="" id="search-form">
+        <input type="search" placeholder="Search here..." name="" id="search-box">
+        <label for="search-box" class="fas fa-search"></label>
+        <i class="fas fa-times" id="close"></i>
+    </form>
+
+
+    <!-- home section starts -->
+    <section class="hero text-center" aria-label="home" id="home">
+
+        <ul class="hero-slider" data-hero-slider>
+
+            <li class="slider-item active" data-hero-slider-item>
+                <div class="slider-bg">
+                    <img src="images/pizza_1.jpg" width="1500" height="750" alt="" class="img-cover">
+                </div>
+
+                <p class="label-2 section-subtitle slider-reveal">amazing & delicious</p>
+                <span class="display-0 hero-1 slider-reveal">Our special Dish</span>
+                <h2 class="display-1 hero-title slider-reveal">
+                    Spicy Nuts Pizza
+                </h2>
+                <p class="display-2 hero-text slider-reveal">Order this to taste our best food</p>
+
+                <a href="menu.html" class="btn btn-secondary slider-reveal">
+                    <span class="text text-1">Order now</span>
+
+                    <span class="text text-2" aria-hidden="true">Order now</span>
+                </a>
+            </li>
+
+            <li class="slider-item" data-hero-slider-item>
+                <div class="slider-bg">
+                    <img src="images/toast_chocolate_1.jpg" width="1500" height="750" alt="" class="img-cover">
+                </div>
+
+                <p class="label-2 section-subtitle slider-reveal">delightful experiences</p>
+                <span class="display-0 hero-1 slider-reveal">Our special Dessert</span>
+                <h2 class="display-1 hero-title slider-reveal">
+                    Cholcolate Toast
+                </h2>
+                <p class="display-2 hero-text slider-reveal">Order this to taste our best Dessert</p>
+
+                <a href="menu.html" class="btn btn-secondary slider-reveal">
+                    <span class="text text-1">Order now</span>
+
+                    <span class="text text-2" aria-hidden="true">Order now</span>
+                </a>
+            </li>
+
+            <li class="slider-item" data-hero-slider-item>
+                <div class="slider-bg">
+                    <img src="images/lemonade_drink_strawberries_1.jpg" width="1500" height="750" alt=""
+                        class="img-cover">
+                </div>
+
+                <p class="label-2 section-subtitle slider-reveal">appetizing beverage</p>
+                <span class="display-0 hero-1 slider-reveal">Our special Drink</span>
+                <h2 class="display-1 hero-title slider-reveal">
+                    Lemonade Strawberry Drink
+                </h2>
+                <p class="display-2 hero-text slider-reveal">Order this to taste our best Dessert</p>
+
+                <a href="menu.html" class="btn btn-secondary slider-reveal">
+                    <span class="text text-1">Order now</span>
+
+                    <span class="text text-2" aria-hidden="true">Order now</span>
+                </a>
+            </li>
+
+        </ul>
+
+        <button class="slider-btn prev" aria-label="slide to previous" data-prev-btn>
+            <ion-icon name="chevron-back"></ion-icon>
+        </button>
+
+        <button class="slider-btn next" aria-label="slide to next" data-next-btn>
+            <ion-icon name="chevron-forward"></ion-icon>
+        </button>
+
+    </section>
+    <!-- home section ends -->
+
+
+    <!-- categories section starts -->
+    <section class="dishes" id="dishes">
+
+        <h2 class="sub-heading">We Offer Top Dishes and Drinks</h2>
+        <h1 class="heading">Categories</h1>
+        <a href="menu.html" class="btn-menu">View Menu</a>
+
+
+        <div class="box-container">
+
+            <div class="box">
+                <img src="images/pizzaa.jpg " alt="">
+                <h3>Fast-Food</h3>
+            </div>
+
+            <div class="box">
+                <img src="images/pancakes_berries.jpg" alt="">
+                <h3>Desserts</h3>
+            </div>
+
+            <div class="box">
+                <img src="images/drink_glass.jpg " alt="">
+                <h3>Beverages</h3>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- categories section ends -->
+
+
+    <!-- Review section starts -->
+    <section class="review" id="review">
+
+        <h2 class="sub-heading">customer's review</h2>
+        <h1 class="heading">what they say</h1>
+
+        <div class="swiper-container review-slider">
+
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide slide">
+                    <i class="fas fa-quote-right"></i>
+                    <div class="user">
+                        <img src="images/pic1.jpg" alt="">
+                        <div class="user-info">
+                            <h3>John D.</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>I've tried several food delivery services, but Crave Wave stands out for its
+                        exceptional service and quality. The food always arrives hot and delicious. It was
+                        great experience to order from this website. Great experience overall!
+                    </p>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <i class="fas fa-quote-right"></i>
+                    <div class="user">
+                        <img src="images/pic2.jpg" alt="">
+                        <div class="user-info">
+                            <h3>Henry L.</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>Crave wave has become my go-to for ordering food. The website is easy to
+                        navigate, and I love the diverse selection of cuisines. The delivery is
+                        usually prompt, and the food quality is consistently excellent. </p>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <i class="fas fa-quote-right"></i>
+                    <div class="user">
+                        <img src="images/pic3.jpg" alt="">
+                        <div class="user-info">
+                            <h3>Mark R.</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>I am thoroughly impressed with Crave Wave. The user interface is smooth,
+                        and the selection of local eateries is top-notch. Every order I've placed
+                        has been accurate and arrived in perfect condition. The customer support is
+                        responsive and friendly.</p>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <i class="fas fa-quote-right"></i>
+                    <div class="user">
+                        <img src="images/pic4.jpg" alt="">
+                        <div class="user-info">
+                            <h3>David M.</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>I've been using Crave Wave for a few months now, and I'm very satisfied.
+                        The food options are diverse, and the quality is excellent. Only had
+                        one minor issue with a late delivery, but customer service handled it well. Great service
+                        overall!</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- Review section ends -->
+
+
+    <!-- Footer Section starts -->
+    <section class="footer">
+
+        <div class="box-container">
+
+            <div class="box">
+                <h3>Locations</h3>
+                <a href="#">Pakistan</a>
+                <a href="#">Japan</a>
+                <a href="#">USA</a>
+                <a href="#">Russia</a>
+                <a href="#">France</a>
+            </div>
+
+            <div class="box">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="menu.html">Menu</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="order.html">Order</a>
+            </div>
+
+            <div class="box">
+                <h3>Contact Info</h3>
+                <a href="#">+123-456-7890</a>
+                <a href="#">111-222-3333</a>
+                <a href="#">support@cravewave.com</a>
+                <a href="#">contact@cravewave.com</a>
+            </div>
+
+            <div class="box">
+                <h3>Follow Us</h3>
+                <a href="#">facebook</a>
+                <a href="#">twitter</a>
+                <a href="#">instagram</a>
+                <a href="#">linkedin</a>
+            </div>
+
+        </div>
+
+        <div class="credit"> copyright @ 2024 by <span>ms. web designer</span> </div>
+
+
+    </section>
+    <!-- Footer Section ends -->
+
+
+    <!-- Swiper link -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    
+    <!--js file link-->
+    <script src="index.js"></script>
+
+
+    <!--IonIcon link-->
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
